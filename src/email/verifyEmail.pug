@@ -1,0 +1,9 @@
+extends base
+
+block content 
+    tr
+        td.body
+            h2 #{subject}
+            p We're excited to have you get started. First, you need to verify your account using the link below.
+            p.center
+                a.btn(href=`${url}`, target='_blank') Verify email

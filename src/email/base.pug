@@ -1,0 +1,31 @@
+doctype html
+html
+  head
+    meta(name='viewport', content='width=device-width')
+    meta(http-equiv='Content-Type', content='text/html; charset=UTF-8')
+    title= subject
+    include _style
+
+  body
+    table.main-table(cellpadding="0" cellspacing="0")
+      tbody
+        tr
+          td(align="center")
+            table.container(cellpadding="0" cellspacing="0")
+              tbody 
+                // Header
+                tr
+                  td.header
+                    h1 _CHEST3R
+                // Body
+                block content
+                // Footer
+                tr
+                  td.footer
+                    | © #{year} _CHEST3R. All rights reserved.
+                    br
+                    | 123 Street, City, Country
+                    br
+                    a(href="#") Unsubscribe
+            // Spacer below email
+            tr(style="height: 40px")
